@@ -494,7 +494,50 @@
       "district": "yosh"
     }
   },
-  "kingstore": {},
+  "kingstore": {
+    "north": {
+      "store": "015",
+      "name": "כרמיאל",
+      "city": "",
+      "address": "היוצרים 15",
+      "district": "north"
+    },
+    "haifa": {
+      "store": "014",
+      "name": "כבאביר חיפה",
+      "city": "",
+      "address": "הלבונה 7 0",
+      "district": "haifa"
+    },
+    "center": {
+      "store": "019",
+      "name": "רמלה",
+      "city": "",
+      "address": "שדרות הרצל, קריית הממשלה 91",
+      "district": "center"
+    },
+    "telaviv": {
+      "store": "018",
+      "name": "יפת-יפו תל אביב יום ביום",
+      "city": "",
+      "address": "יפת 65 65",
+      "district": "telaviv"
+    },
+    "jerusalem": {
+      "store": "3386",
+      "name": "וולט ירושלים",
+      "city": "",
+      "address": "unknown",
+      "district": "jerusalem"
+    },
+    "south": {
+      "store": "008",
+      "name": "באר שבע",
+      "city": "",
+      "address": "קישון  32,מרכז מסחרי חוצות להב 0",
+      "district": "south"
+    }
+  },
   "maayan2000": {
     "north": {
       "store": "028",
