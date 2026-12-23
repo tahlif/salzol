@@ -538,43 +538,7 @@
       "district": "south"
     }
   },
-  "maayan2000": {
-    "north": {
-      "store": "028",
-      "name": "טבריה",
-      "city": "",
-      "address": "מיכאל 7",
-      "district": "north"
-    },
-    "haifa": {
-      "store": "008",
-      "name": "פרי מגדים",
-      "city": "פרי מגדים",
-      "address": "פרי מגדים 19",
-      "district": "haifa"
-    },
-    "jerusalem": {
-      "store": "063",
-      "name": "מורדות גילה",
-      "city": "אבנר חי שאקי גילה ירושלים",
-      "address": "אבנר חי שאקי 27 גילה ירושלים 27",
-      "district": "jerusalem"
-    },
-    "south": {
-      "store": "065",
-      "name": "מרכז גילת",
-      "city": "",
-      "address": "unknown",
-      "district": "south"
-    },
-    "yosh": {
-      "store": "011",
-      "name": "הר חומה",
-      "city": "ברש רועי",
-      "address": "ברש רועי 1",
-      "district": "yosh"
-    }
-  },
+  "maayan2000": {},
   "zolvebegadol": {
     "north": {
       "store": "015",
