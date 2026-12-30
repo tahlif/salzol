@@ -101,7 +101,57 @@
       "district": "yosh"
     }
   },
-  "osherad": {},
+  "osherad": {
+    "north": {
+      "store": "019",
+      "name": "עפולה",
+      "city": "",
+      "address": "חיים לסקוב",
+      "district": "north"
+    },
+    "haifa": {
+      "store": "030",
+      "name": "חיפה",
+      "city": "",
+      "address": "דרך בר יהודה 31",
+      "district": "haifa"
+    },
+    "center": {
+      "store": "025",
+      "name": "ראשון לציון",
+      "city": "",
+      "address": "אצל 26",
+      "district": "center"
+    },
+    "telaviv": {
+      "store": "024",
+      "name": "תל אביב",
+      "city": "",
+      "address": "קרמינצקי 3",
+      "district": "telaviv"
+    },
+    "jerusalem": {
+      "store": "026",
+      "name": "תלפיות",
+      "city": "",
+      "address": "פייר קניג 26 קניון הדר",
+      "district": "jerusalem"
+    },
+    "south": {
+      "store": "013",
+      "name": "באר שבע",
+      "city": "",
+      "address": "הקוצר 15 אזור תעשיה עמק שרה",
+      "district": "south"
+    },
+    "yosh": {
+      "store": "018",
+      "name": "ביתר עילית",
+      "city": "",
+      "address": "בניין דוד 5",
+      "district": "yosh"
+    }
+  },
   "yohananof": {
     "north": {
       "store": "037",
